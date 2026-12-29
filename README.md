@@ -50,16 +50,16 @@ sh mvnw spring-boot:run
 
 Use a new Terminal session to go back to the defaults. Keep database and SMTP credentials outside Git.
 
-## Optional email reminders
+## Email Reminders
 
-Reminders are off by default. To try them without sending external email, run a local SMTP test inbox such as Mailpit on port 1025. Then start the app from another terminal.
+Email reminders are disabled by default. For local testing, start Mailpit on port 1025 and run the following command in a separate terminal.
 
-```sh
+```bash
 CLINIC_REMINDERS_ENABLED=true CLINIC_REMINDERS_FROM=clinic@example.test \
 SPRING_MAIL_HOST=127.0.0.1 SPRING_MAIL_PORT=1025 sh mvnw spring-boot:run
 ```
 
-Enter a sample address when booking. While the app is running, it checks every minute for upcoming bookings within 24 hours. It skips cancelled bookings, retries failed sends, and clears the recipient after successful delivery. A row lock coordinates competing workers. An SMTP delivery followed by a database commit failure could still lead to a duplicate. This is a demo, without a production mail queue or bounce handling.
+You can check the reminder emails in Mailpit without sending them to real email addresses.
 
 ## How it works
 
