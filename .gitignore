@@ -20,7 +20,7 @@ generated/
 .factorypath
 
 # newman reports
-./src/test/postman/reports/
+/src/test/postman/reports/
 
 # Local mail credentials and build logs
 .env
