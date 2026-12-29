@@ -1,0 +1,29 @@
+# Modified for the appointment extension. See CHANGES.md.
+target/*
+.settings/*
+.classpath
+.project
+.idea
+*.iml
+/target
+
+generated/
+
+# jenv local settings
+.java-version
+
+# Mac OS X indexing
+.DS_Store
+
+# asdf generated files
+.tool-versions
+.factorypath
+
+# newman reports
+./src/test/postman/reports/
+
+# Local mail credentials and build logs
+.env
+.env.*
+*.log
+**/application-local.properties

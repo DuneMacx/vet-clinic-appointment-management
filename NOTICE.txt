@@ -1,0 +1,17 @@
+clinic-appointment-management
+An open source project by Akshay.
+Licensed under the Apache License, Version 2.0. See LICENSE.txt.
+
+This project is built on Spring PetClinic REST, also under the Apache License 2.0:
+https://github.com/spring-petclinic/spring-petclinic-rest
+(commit 04e7c08516b6ae357310b8ed541c749563563081)
+Copyright 2002-2018 the original author or authors. The original authors are
+named in the source files they wrote.
+
+The original files have been modified and updated. Java packages, settings, database names
+and web addresses were updated, and appointment booking was added.
+See CHANGES.md.
+
+The booking page includes the Atkinson Hyperlegible font, Copyright 2020
+Braille Institute of America, Inc., under the SIL Open Font License 1.1.
+See src/main/resources/static/fonts/OFL.txt.

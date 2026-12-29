@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Clinic Appointment Management</title>
+  <meta name="author" content="Akshay">
+  <link rel="stylesheet" href="schedule.css">
+  <script defer src="schedule.js"></script>
+</head>
+<body>
+<header>
+  <strong>Clinic Appointment Management</strong>
+  <a href="swagger-ui/index.html">API reference</a>
+</header>
+<main>
+  <section class="booking" aria-labelledby="bookTitle">
+    <h1 id="bookTitle">Book a visit</h1>
+    <form id="book">
+      <label for="date">Date</label>
+      <input id="date" type="date" required disabled>
+      <label for="pet">Pet and owner</label>
+      <select id="pet" required disabled></select>
+      <label for="vet">Vet</label>
+      <select id="vet" required disabled></select>
+      <fieldset>
+        <legend>Start time</legend>
+        <div id="slots"></div>
+        <p id="slotHint">Visits last 30 minutes.</p>
+      </fieldset>
+      <div id="emailRow" hidden>
+        <label for="email">Reminder email (optional)</label>
+        <input type="email" id="email" maxlength="254" placeholder="owner@example.com">
+      </div>
+      <button id="submit" type="submit" disabled>Choose a time</button>
+    </form>
+    <p id="notice" role="status" aria-live="polite"></p>
+  </section>
+  <section class="day" aria-labelledby="dayTitle">
+    <div class="dayHead">
+      <h2 id="dayTitle">Schedule</h2>
+      <button id="refresh" type="button">Refresh</button>
+    </div>
+    <p id="count"></p>
+    <div id="list"></div>
+  </section>
+</main>
+<footer>
+  <span id="zone">Loading clinic hours</span>
+  <span>Open source project by Akshay</span>
+</footer>
+<dialog id="confirm" aria-labelledby="confirmTitle">
+  <form method="dialog">
+    <h2 id="confirmTitle">Cancel this visit?</h2>
+    <p id="summary"></p>
+    <div class="choices">
+      <button value="keep">Keep visit</button>
+      <button value="cancel" class="danger">Cancel visit</button>
+    </div>
+  </form>
+</dialog>
+</body>
+</html>
